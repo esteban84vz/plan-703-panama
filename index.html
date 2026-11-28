@@ -90,7 +90,9 @@ function vProg(){const t=todayStr(),A=all().filter(a=>a.d.date<=t);
  const ws=A.flatMap(a=>a.d.workouts).filter(x=>x.sport!=='rest');const dn=ws.filter(done);const pct=ws.length?Math.round(dn.length/ws.length*100):0;
  const by={};dn.forEach(x=>{const s=by[x.sport]=by[x.sport]||{n:0,m:0,min:0};s.n++;s.m+=dist(x);s.min+=x.durationMinutes||0});
  const tot=dn.reduce((a,x)=>a+(x.durationMinutes||0),0);
- let h=`<h2>Cumplimiento hasta hoy</h2><div class="card"><div class="row"><div class="t" style="font-size:28px">${pct}%</div><div class="m">${dn.length} de ${ws.length} sesiones</div></div><div class="bar" style="margin-top:8px"><i style="width:${pct}%"></i></div></div>`;
+ const allw=plan.weeks.flatMap(w=>w.days.flatMap(d=>d.workouts)).filter(x=>x.sport!=='rest'),pt=Math.round(dn.length/allw.length*100);
+ let h=`<h2>Avance del plan completo</h2><div class="card"><div class="row"><div class="t" style="font-size:28px">${pt}%</div><div class="m">${dn.length} de ${allw.length} sesiones</div></div><div class="bar" style="margin-top:8px"><i style="width:${pt}%"></i></div></div>
+ <h2>Cumplimiento de lo que ya tocaba</h2><div class="card"><div class="row"><div class="t" style="font-size:28px">${pct}%</div><div class="m">${dn.length} de ${ws.length} sesiones</div></div><div class="bar" style="margin-top:8px"><i style="width:${pct}%"></i></div><div class="m" style="margin-top:8px">Sesiones hechas frente a las que estaban planificadas hasta hoy.</div></div>`;
  h+=`<div class="grid"><div class="stat"><span class="m">Tiempo total</span><b>${(tot/60).toFixed(1)} h</b></div>`;
  ['swim','bike','run','strength'].forEach(k=>{const s=by[k]||{n:0,m:0};h+=`<div class="stat"><span class="m">${SP[k][0]}</span><b>${s.m?km(s.m)+' km':s.n+' ses.'}</b><span class="m">${s.n} sesiones</span></div>`});h+='</div>';
  const W=plan.weeks.filter(w=>w.startDate<=t),n=W.length,bw=300/Math.max(n,1);
