@@ -86,7 +86,7 @@ function vPlan(){const t=todayStr();let h='';
  main.innerHTML=h;document.querySelectorAll('.wk>.row').forEach(r=>r.onclick=()=>r.parentElement.classList.toggle('open'));
  const c=document.querySelector('.wk.cur');if(c)c.scrollIntoView({block:'center'})}
 function vCal(){main.className='cal';main.innerHTML='<iframe src="viewer.html" title="Calendario"></iframe>'}
-function vProg(){const t=todayStr(),A=all().filter(a=>a.d.date<=t);
+function vResumen(){const t=todayStr(),A=all().filter(a=>a.d.date<=t);
  const ws=A.flatMap(a=>a.d.workouts).filter(x=>x.sport!=='rest');const dn=ws.filter(done);const pct=ws.length?Math.round(dn.length/ws.length*100):0;
  const by={};dn.forEach(x=>{const s=by[x.sport]=by[x.sport]||{n:0,m:0,min:0};s.n++;s.m+=dist(x);s.min+=x.durationMinutes||0});
  const tot=dn.reduce((a,x)=>a+(x.durationMinutes||0),0);
@@ -102,6 +102,57 @@ function vProg(){const t=todayStr(),A=all().filter(a=>a.d.date<=t);
  const miss=ws.filter(x=>!done(x)&&x.missed);
  h+=`<h2>Sin registro (${miss.length})</h2>`+(miss.length?miss.slice(-6).reverse().map(x=>`<div class="card ${x.sport}"><div class="t">${x.name}</div><div class="m">${x.id}</div></div>`).join(''):'<div class="card"><div class="m">Nada pendiente.</div></div>');
  main.innerHTML=h}
+
+let acts=[],ptab=localStorage.getItem('p703ptab')||'res',openAct=null;
+const mmss=s=>Math.floor(s/60)+':'+String(Math.round(s%60)).padStart(2,'0');
+const pace=a=>a.sport==='run'?a.durS/a.distM*1000:a.sport==='swim'?a.durS/a.distM*100:0;
+const wkKey=d=>{const x=parse(d);const w=(x.getDay()+6)%7;x.setDate(x.getDate()-w);return iso(x)};
+function line(pts,o){o=o||{};if(pts.length<2)return'<div class="m">Aún no hay datos suficientes.</div>';
+ const W=320,H=170,L=34,R=8,T=10,B=22;let ys=pts.map(p=>p.y);if(o.band)ys=ys.concat(o.band);if(o.ref)ys=ys.concat([o.ref]);
+ let mn=Math.min(...ys),mx=Math.max(...ys);const pad=(mx-mn)*.12||1;mn-=pad;mx+=pad;
+ const t0=parse(pts[0].x).getTime(),t1=parse(pts[pts.length-1].x).getTime()||t0+1;
+ const X=x=>L+((parse(x).getTime()-t0)/(t1-t0||1))*(W-L-R),Y=y=>o.inv?T+(y-mn)/(mx-mn)*(H-T-B):H-B-(y-mn)/(mx-mn)*(H-T-B);
+ let g='';for(let i=0;i<4;i++){const v=mn+(mx-mn)*i/3;g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#3b3b3f" stroke-width=".5"/><text x="${L-4}" y="${Y(v)+3}" font-size="8" fill="#a0a0a6" text-anchor="end">${o.fmt?o.fmt(v):Math.round(v)}</text>`}
+ if(o.band)g+=`<rect x="${L}" width="${W-L-R}" y="${Math.min(Y(o.band[0]),Y(o.band[1]))}" height="${Math.abs(Y(o.band[0])-Y(o.band[1]))}" fill="#3ecf8e" opacity=".15"/>`;
+ if(o.ref)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(o.ref)}" y2="${Y(o.ref)}" stroke="#f5a524" stroke-dasharray="4 3"/>`;
+ const d=pts.map((p,i)=>(i?'L':'M')+X(p.x).toFixed(1)+' '+Y(p.y).toFixed(1)).join(' ');
+ g+=`<path d="${d}" fill="none" stroke="${o.color||'#ed1c24'}" stroke-width="2"/>`+pts.map(p=>`<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="3" fill="${o.color||'#ed1c24'}"/>`).join('');
+ const a=parse(pts[0].x),b=parse(pts[pts.length-1].x);
+ const la=o.xl?o.xl[0]:a.getDate()+' '+MES[a.getMonth()],lb=o.xl?o.xl[1]:b.getDate()+' '+MES[b.getMonth()];
+ g+=`<text x="${L}" y="${H-6}" font-size="8" fill="#a0a0a6">${la}</text><text x="${W-R}" y="${H-6}" font-size="8" fill="#a0a0a6" text-anchor="end">${lb}</text>`;
+ return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">${g}</svg>`}
+function bars(items,color,fmt){if(!items.length)return'';const W=320,H=130,mx=Math.max(...items.map(i=>i[1]),1),bw=(W-10)/items.length;
+ return `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto">${items.map((it,i)=>{const h=it[1]/mx*(H-34);return`<rect x="${5+i*bw+bw*.12}" y="${H-18-h}" width="${bw*.76}" height="${h}" rx="2" fill="${color}"/><text x="${5+i*bw+bw/2}" y="${H-18-h-3}" font-size="8" fill="#dcdce0" text-anchor="middle">${fmt(it[1])}</text><text x="${5+i*bw+bw/2}" y="${H-5}" font-size="8" fill="#a0a0a6" text-anchor="middle">${it[0]}</text>`}).join('')}</svg>`}
+function weekly(list,val){const m={};list.forEach(a=>{const k=wkKey(a.date);m[k]=(m[k]||0)+val(a)});return Object.keys(m).sort().slice(-10).map(k=>{const d=parse(k);return[d.getDate()+'/'+(d.getMonth()+1),m[k]]})}
+function actRow(a){const[n]=SP[a.sport]||[a.sport];const p=pace(a);
+ return `<div class="card ${a.sport==='walk'?'':a.sport}" data-a="${a.id}"><div class="row"><div><div class="t">${a.name}</div><div class="m">${fd(a.date)} · ${n}</div></div><div style="text-align:right"><div class="t">${a.distM?km(a.distM)+' km':''}</div><div class="m">${Math.round(a.durS/60)} min</div></div></div>
+ <div class="m" style="margin-top:6px">${p?(a.sport==='run'?mmss(p)+'/km':mmss(p)+'/100 m'):''}${a.avgHr?' · FC '+a.avgHr+' (máx '+(a.maxHr||'-')+')':a.maxHr?' · FC máx '+a.maxHr:''}${a.elev?' · +'+a.elev+' m':''}</div>
+ ${openAct===a.id&&a.laps?`<div style="margin-top:10px"><div class="m">Ritmo por km</div>${line(a.laps.map((l,i)=>({x:iso(new Date(2000,0,1+i)),y:l[0]})),{inv:true,fmt:mmss,color:'#fb923c',xl:['km 1','km '+a.laps.length]})}<div class="m">FC por km</div>${line(a.laps.map((l,i)=>({x:iso(new Date(2000,0,1+i)),y:l[1]})),{band:[145,159],color:'#ed1c24',xl:['km 1','km '+a.laps.length]})}</div>`:openAct===a.id?'<div class="m" style="margin-top:8px">Sin detalle por kilómetro todavía.</div>':''}</div>`}
+function vProg(){main.className='';
+ const tabs=[['res','Resumen'],['run','Carrera'],['bike','Bici'],['swim','Natación'],['all','Actividades']];
+ let h=`<div class="pill">${tabs.map(([k,l])=>`<button data-p="${k}" class="${k===ptab?'on':''}">${l}</button>`).join('')}</div><div id="pbody"></div>`;
+ main.innerHTML=h;const body=$('#pbody');
+ document.querySelectorAll('.pill button').forEach(b=>b.onclick=()=>{ptab=b.dataset.p;localStorage.setItem('p703ptab',ptab);openAct=null;vProg()});
+ const A=acts.slice();const by=k=>A.filter(a=>a.sport===k);
+ if(ptab==='res'){vResumen();const keep=main.innerHTML;main.innerHTML=h;$('#pbody').innerHTML=keep;document.querySelectorAll('.pill button').forEach(b=>b.onclick=()=>{ptab=b.dataset.p;localStorage.setItem('p703ptab',ptab);vProg()});return}
+ if(ptab==='run'){const R=by('run');
+  const avgP=R.length?R.reduce((s,a)=>s+a.durS,0)/R.reduce((s,a)=>s+a.distM,0)*1000:0;
+  body.innerHTML=`<div class="grid"><div class="stat"><span class="m">Carreras</span><b>${R.length}</b></div><div class="stat"><span class="m">Distancia</span><b>${km(R.reduce((s,a)=>s+a.distM,0))} km</b></div><div class="stat"><span class="m">Ritmo medio</span><b>${avgP?mmss(avgP):'-'}</b></div><div class="stat"><span class="m">Más larga</span><b>${km(Math.max(0,...R.map(a=>a.distM)))} km</b></div></div>
+  <h2>Ritmo medio por carrera (/km)</h2><div class="card">${line(R.map(a=>({x:a.date,y:pace(a)})),{inv:true,fmt:mmss,color:'#fb923c',ref:296})}<div class="m">Línea naranja: ritmo de umbral 4:56/km. Más arriba = más rápido.</div></div>
+  <h2>FC media por carrera</h2><div class="card">${line(R.filter(a=>a.avgHr).map(a=>({x:a.date,y:a.avgHr})),{band:[145,159],color:'#ed1c24'})}<div class="m">Banda verde: Z2 (145-159). Las tiradas fáciles deberían quedar dentro.</div></div>
+  <h2>Km por semana</h2><div class="card">${bars(weekly(R,a=>a.distM/1000),'#fb923c',v=>v.toFixed(0))}</div>`}
+ if(ptab==='bike'){const R=by('bike');
+  body.innerHTML=`<div class="grid"><div class="stat"><span class="m">Sesiones</span><b>${R.length}</b></div><div class="stat"><span class="m">Distancia</span><b>${km(R.reduce((s,a)=>s+a.distM,0))} km</b></div><div class="stat"><span class="m">Tiempo</span><b>${(R.reduce((s,a)=>s+a.durS,0)/3600).toFixed(1)} h</b></div><div class="stat"><span class="m">FC media</span><b>${R.length?Math.round(R.reduce((s,a)=>s+(a.avgHr||0),0)/R.length):'-'}</b></div></div>
+  <h2>FC media por sesión</h2><div class="card">${line(R.filter(a=>a.avgHr).map(a=>({x:a.date,y:a.avgHr})),{band:[112,123],ref:138,color:'#a78bfa'})}<div class="m">Banda verde: Z2 (112-123). Línea naranja: umbral 138.</div></div>
+  <h2>Velocidad media (km/h)</h2><div class="card">${line(R.map(a=>({x:a.date,y:a.distM/a.durS*3.6})),{fmt:v=>v.toFixed(1),color:'#a78bfa'})}</div>
+  <h2>Km por semana</h2><div class="card">${bars(weekly(R,a=>a.distM/1000),'#a78bfa',v=>v.toFixed(0))}</div>`}
+ if(ptab==='swim'){const R=by('swim').filter(a=>a.distM>=300);
+  body.innerHTML=`<div class="grid"><div class="stat"><span class="m">Sesiones</span><b>${R.length}</b></div><div class="stat"><span class="m">Distancia</span><b>${km(R.reduce((s,a)=>s+a.distM,0))} km</b></div><div class="stat"><span class="m">Más larga</span><b>${Math.max(0,...R.map(a=>a.distM))} m</b></div><div class="stat"><span class="m">CSS</span><b>${plan.zones.swim.css.replace('/100m','')}</b></div></div>
+  <h2>Ritmo medio por sesión (/100 m)</h2><div class="card">${line(R.map(a=>({x:a.date,y:pace(a)})),{inv:true,fmt:mmss,color:'#38bdf8',ref:135})}<div class="m">Incluye descansos entre series, por eso sale más lento que tu CSS (línea naranja 2:15).</div></div>
+  <h2>FC media por sesión</h2><div class="card">${line(R.filter(a=>a.avgHr).map(a=>({x:a.date,y:a.avgHr})),{color:'#38bdf8'})}</div>
+  <h2>Metros por semana</h2><div class="card">${bars(weekly(R,a=>a.distM),'#38bdf8',v=>Math.round(v))}</div>`}
+ if(ptab==='all'){body.innerHTML=`<div class="m" style="margin-bottom:8px">${A.length} actividades de Garmin. Toca una para ver el detalle por km (carreras recientes).</div>`+A.slice().reverse().map(actRow).join('');
+  document.querySelectorAll('[data-a]').forEach(c=>c.onclick=()=>{const id=+c.dataset.a;openAct=openAct===id?null:id;const y=main.scrollTop;vProg();main.scrollTop=y})}}
 function zt(rows,cols){return`<table><tr>${cols.map(c=>`<th>${c[0]}</th>`).join('')}</tr>${rows.map(r=>`<tr>${cols.map(c=>`<td>${c[1](r)}</td>`).join('')}</tr>`).join('')}</table>`}
 function vZon(){const z=plan.zones,hr=r=>r.hrHigh>=190?r.hrLow+'+':(r.hrLow?r.hrLow+'-':'< ')+r.hrHigh;const R=plan.raceStrategy;
  let h=`<h2>Carrera · FC umbral ${z.run.hr.lthr} · ritmo ${z.run.pace.thresholdPace}</h2><div class="card">${zt(z.run.hr.zones,[['Z',r=>r.zone],['Nombre',r=>r.name],['FC',hr]])}</div><div class="card">${zt(z.run.pace.zones,[['Tipo',r=>r.zone],['Nombre',r=>r.name],['Ritmo',r=>r.pace]])}</div>`;
@@ -113,6 +164,7 @@ function vZon(){const z=plan.zones,hr=r=>r.hrHigh>=190?r.hrLow+'+':(r.hrLow?r.hr
 function render(){nav();main.className='';main.scrollTop=0;if(!plan)return;({hoy:vHoy,plan:vPlan,cal:vCal,prog:vProg,zon:vZon})[tab]();
  $('#sub').textContent=plan.meta.athlete+' · '+plan.meta.event}
 async function load(){try{const r=await fetch('plan.json?'+Date.now(),{cache:'no-store'});plan=await r.json();localStorage.setItem('p703plan',JSON.stringify(plan))}catch(e){try{plan=JSON.parse(localStorage.getItem('p703plan'))}catch(_){}}
+ try{const r=await fetch('activities.json?'+Date.now(),{cache:'no-store'});acts=(await r.json()).activities;localStorage.setItem('p703acts',JSON.stringify(acts))}catch(e){try{acts=JSON.parse(localStorage.getItem('p703acts'))||[]}catch(_){acts=[]}}
  if(!plan){main.innerHTML='<div class="card">No se pudo cargar el plan. Conéctate a internet una vez.</div>';return}
  render()}
 nav();load();
