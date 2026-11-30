@@ -1923,11 +1923,12 @@
        "type": "technique",
        "name": "Natacion suave de activacion",
        "description": "Corta y suave. La prueba de CSS paso a la semana 10.",
-       "completed": false,
+       "completed": true,
        "durationMinutes": 25,
        "primaryZone": "Zona 2",
        "humanReadable": "Cal: 20 largos (300 m) facil\nTecnica: 4x4 largos (60 m)\nRitmo de carrera: 2x7 largos (105 m) a CSS (~20 s/largo), 30 s pausa\nEnfriar: 7 largos (105 m)",
-       "distanceMeters": 855
+       "distanceMeters": 855,
+       "testNote": "Hecho: 810 m en 23:50, media 2:31/100 m, FC media 114 (máx 151). 2x105 m a 2:01 y 2:07/100 m: más rápido que el CSS 2:15 en una sesión que era suave. Técnica: el reloj registró 3 de 4 series de 60 m."
       }
      ]
     },
@@ -1941,10 +1942,11 @@
        "type": "recovery",
        "name": "Rodaje de activacion (bici estacionaria)",
        "description": "Solo para soltar las piernas. Deja lista la bolsa y la ropa de manana.",
-       "completed": false,
+       "completed": true,
        "durationMinutes": 20,
        "primaryZone": "Zona 1-2",
-       "humanReadable": "20 min en Z2 baja (FC menos de 123) con 3x20 s a la cadencia de carrera (90-95 rpm)"
+       "humanReadable": "20 min en Z2 baja (FC menos de 123) con 3x20 s a la cadencia de carrera (90-95 rpm)",
+       "testNote": "Hecho: bici estacionaria 20:35 (Garmin sin distancia), FC media 114, máx 135. Media dentro de Z2 baja (<123); el máximo pasó de 123."
       },
       {
        "id": "w9-sat-run",
@@ -1952,10 +1954,11 @@
        "type": "recovery",
        "name": "Trote de activacion",
        "description": "Trote muy suave con 3 rectas cortas.",
-       "completed": false,
+       "completed": true,
        "durationMinutes": 10,
        "primaryZone": "Zona 1-2",
-       "humanReadable": "10 min trote suave (6:15/km o mas lento) + 3 rectas de 15 s"
+       "humanReadable": "10 min trote suave (6:15/km o mas lento) + 3 rectas de 15 s",
+       "testNote": "Hecho: 2.08 km en 11:43, 5:38/km, FC media 141, máx 160. Más rápido que el 6:15/km indicado; FC bajo Z2 de carrera (145)."
       }
      ]
     },
@@ -1969,10 +1972,11 @@
        "type": "race",
        "name": "Triatlon sprint (bici estatica)",
        "description": "Carrera B: practica de ritmo, transiciones y nutricion. Salida a las 6 am por heats. Desayuno ligero 2-3 h antes (version liviana de lo habitual), 1 gel unos 15 min antes de tu heat, agua en sorbos.",
-       "completed": false,
+       "completed": true,
        "durationMinutes": 100,
        "primaryZone": null,
-       "humanReadable": "Natacion 750 m = 30 largos de 25 m: 2:15-2:20/100 m (33-35 s por largo). Primeros 100 m controlados.\nT1: secarte y salir rapido (2-3 min)\nBici 20 km (estatica): FC 130-137, esfuerzo 7-8/10, sin pasar de 138. La distancia depende de la maquina: guiate por FC y esfuerzo.\nT2: cambio de calzado (1-2 min)\nCarrera 5 km (calle ondulada): km 1 a 5:10-5:15, km 2-4 a 4:55-5:05, km 5 a todo si hay margen. FC final 170-178."
+       "humanReadable": "Natacion 750 m = 30 largos de 25 m: 2:15-2:20/100 m (33-35 s por largo). Primeros 100 m controlados.\nT1: secarte y salir rapido (2-3 min)\nBici 20 km (estatica): FC 130-137, esfuerzo 7-8/10, sin pasar de 138. La distancia depende de la maquina: guiate por FC y esfuerzo.\nT2: cambio de calzado (1-2 min)\nCarrera 5 km (calle ondulada): km 1 a 5:10-5:15, km 2-4 a 4:55-5:05, km 5 a todo si hay margen. FC final 170-178.",
+       "testNote": "Hecho: triatlón sprint, total 1:42:57. Nado 750 m en 18:08 (2:25/100 m con pausas, 2:10 en movimiento), FC 153; objetivo 2:15-2:20. T1 3:15. Bici estacionaria 58:34, 18.7 km, FC media 151 (máx 176): muy sobre 130-137 y el tope 138. T2 0:28. Carrera 4.79 km en 22:30, 4:42/km, FC media 182 (máx 189), sobre 170-178; parciales 5:01, 4:33, 4:44, 4:50 y 4:17/km (últimos 787 m)."
       }
      ]
     }

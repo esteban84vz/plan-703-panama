@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-27",
+"updated": "2026-11-29",
 "activities": [
 {
 "id": 24548877757,
@@ -435,6 +435,28 @@
 "durS": 1430,
 "avgHr": 114,
 "maxHr": 151
+},
+{
+"id": 25226331832,
+"date": "2026-11-28",
+"time": "08:21",
+"sport": "brick",
+"name": "Fraijanes Multideporte",
+"distM": 8571,
+"durS": 1993,
+"maxHr": 160,
+"elev": 34
+},
+{
+"id": 25236353589,
+"date": "2026-11-29",
+"time": "06:38",
+"sport": "brick",
+"name": "Santa Catarina Pinula Multideporte",
+"distM": 24396,
+"durS": 6177,
+"maxHr": 189,
+"elev": 45
 }
 ]
 }
