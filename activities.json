@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29",
+"updated": "2026-12-01",
 "activities": [
 {
 "id": 24548877757,
@@ -457,6 +457,18 @@
 "durS": 6177,
 "maxHr": 189,
 "elev": 45
+},
+{
+"id": 25251363131,
+"date": "2026-11-30",
+"time": "18:05",
+"sport": "walk",
+"name": "Fraijanes Caminar",
+"distM": 3070,
+"durS": 2823,
+"avgHr": 84,
+"maxHr": 109,
+"elev": 41
 }
 ]
 }
