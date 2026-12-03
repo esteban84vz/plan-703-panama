@@ -1976,7 +1976,7 @@
        "durationMinutes": 100,
        "primaryZone": null,
        "humanReadable": "Natacion 750 m = 30 largos de 25 m: 2:15-2:20/100 m (33-35 s por largo). Primeros 100 m controlados.\nT1: secarte y salir rapido (2-3 min)\nBici 20 km (estatica): FC 130-137, esfuerzo 7-8/10, sin pasar de 138. La distancia depende de la maquina: guiate por FC y esfuerzo.\nT2: cambio de calzado (1-2 min)\nCarrera 5 km (calle ondulada): km 1 a 5:10-5:15, km 2-4 a 4:55-5:05, km 5 a todo si hay margen. FC final 170-178.",
-       "testNote": "Hecho: triatlón sprint, total 1:42:57. Nado 750 m en 18:08 (2:25/100 m con pausas, 2:10 en movimiento), FC 153; objetivo 2:15-2:20. T1 3:15. Bici estacionaria 58:34, 18.7 km, FC media 151 (máx 176): muy sobre 130-137 y el tope 138. T2 0:28. Carrera 4.79 km en 22:30, 4:42/km, FC media 182 (máx 189), sobre 170-178; parciales 5:01, 4:33, 4:44, 4:50 y 4:17/km (últimos 787 m)."
+       "testNote": "Hecho: triatlón sprint, tiempo oficial 1:42:48 (reloj 1:42:57). Nado 750 m en 18:08 (2:25/100 m con pausas, 2:10 en movimiento), FC 153; objetivo 2:15-2:20. T1 3:15 (con los tenis puestos para la bici). Bici estacionaria 58:34: 20 km en la consola (el reloj midió 18.7 km), FC media 151 (máx 176), muy sobre 130-137. Con resistencia 5 a ~90 rpm la velocidad era baja; al subir a 7 fue a ~28 km/h. T2 0:28 (solo chip, gorra y salir). Carrera 4.79 km según GPS en 22:30, 4:42/km, FC media 182 (máx 189), sobre el umbral 179; parciales 5:01, 4:33, 4:44, 4:50 y 4:17/km (últimos 787 m). La organización marca 5 km; se usa el GPS."
       }
      ]
     }

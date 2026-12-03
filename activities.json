@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "activities": [
 {
 "id": 24548877757,
@@ -452,11 +452,43 @@
 "date": "2026-11-29",
 "time": "06:38",
 "sport": "brick",
-"name": "Santa Catarina Pinula Multideporte",
+"name": "Triatlón sprint (oficial 1:42:48)",
 "distM": 24396,
 "durS": 6177,
 "maxHr": 189,
-"elev": 45
+"elev": 45,
+"segments": [
+[
+"Natación 750 m",
+"18:08",
+"153",
+"185"
+],
+[
+"T1 (85 m)",
+"3:14",
+"160",
+"188"
+],
+[
+"Bici 20 km (consola)",
+"58:36",
+"151",
+"176"
+],
+[
+"T2 (72 m)",
+"0:28",
+"171",
+"175"
+],
+[
+"Carrera 4,79 km (GPS)",
+"22:30",
+"182",
+"189"
+]
+]
 },
 {
 "id": 25251363131,
@@ -469,6 +501,18 @@
 "avgHr": 84,
 "maxHr": 109,
 "elev": 41
+},
+{
+"id": 25262775261,
+"date": "2026-12-01",
+"time": "17:36",
+"sport": "walk",
+"name": "Fraijanes Caminar",
+"distM": 3223,
+"durS": 2755,
+"avgHr": 96,
+"maxHr": 118,
+"elev": 56
 }
 ]
 }
