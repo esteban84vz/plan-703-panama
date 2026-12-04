@@ -2079,7 +2079,9 @@
        "targetHR": {
         "low": 127,
         "high": 132
-       }
+       },
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
@@ -2096,7 +2098,9 @@
        "completed": false,
        "durationMinutes": 65,
        "primaryZone": "Zona 5",
-       "humanReadable": "Cal 15 min + 4 rectas\n6x1000 m a 4:54-5:01/km, 90 s trote\nEnfriar 10 min"
+       "humanReadable": "Cal 15 min + 4 rectas\n6x1000 m a 4:54-5:01/km, 90 s trote\nEnfriar 10 min",
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
