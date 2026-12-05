@@ -1,1 +1,530 @@
-{"updated": "2026-12-05", "activities": [{"id": 24548877757, "date": "2026-09-29", "time": "18:40", "sport": "swim", "name": "Semana 1 - Día 1", "distM": 1275, "durS": 2511, "avgHr": 132, "maxHr": 166}, {"id": 24561191028, "date": "2026-09-30", "time": "17:40", "sport": "bike", "name": "Ciclismo en sala", "distM": 17860, "durS": 3026, "avgHr": 120, "maxHr": 141}, {"id": 24584275409, "date": "2026-10-02", "time": "18:20", "sport": "swim", "name": "Semana 1 - Sesión 2", "distM": 1485, "durS": 2785, "avgHr": 128, "maxHr": 161}, {"id": 24594845234, "date": "2026-10-03", "time": "12:52", "sport": "bike", "name": "Salida larga Z2 (bici)", "distM": 21240, "durS": 3608, "avgHr": 125, "maxHr": 147}, {"id": 24603307735, "date": "2026-10-04", "time": "06:38", "sport": "run", "name": "Tirada larga 65 min", "distM": 10514, "durS": 3855, "avgHr": 147, "maxHr": 174, "elev": 113}, {"id": 24631688481, "date": "2026-10-06", "time": "12:42", "sport": "swim", "name": "Semana 2 - Sesión 3", "distM": 1470, "durS": 2668, "avgHr": 142, "maxHr": 172}, {"id": 24634327940, "date": "2026-10-06", "time": "18:47", "sport": "strength", "name": "Fuerza: Fundamento", "distM": 0, "durS": 3259, "avgHr": 97, "maxHr": 135}, {"id": 24646771474, "date": "2026-10-07", "time": "18:36", "sport": "bike", "name": "Prueba de 20 minutos (bici)", "distM": 17860, "durS": 3000, "avgHr": 125, "maxHr": 149}, {"id": 24658242740, "date": "2026-10-08", "time": "18:57", "sport": "run", "name": "Prueba de 30 minutos (carrera, cinta)", "distM": 11815, "durS": 3606, "avgHr": 146, "maxHr": 180}, {"id": 24796400927, "date": "2026-10-20", "time": "15:24", "sport": "swim", "name": "Semana 4 - Prueba CSS", "distM": 1200, "durS": 2635, "avgHr": 142, "maxHr": 184}, {"id": 24876261414, "date": "2026-10-27", "time": "18:17", "sport": "swim", "name": "Semana 5 - Sesión 1", "distM": 1620, "durS": 3083, "avgHr": 148, "maxHr": 176}, {"id": 24885646299, "date": "2026-10-28", "time": "12:30", "sport": "bike", "name": "Semana 5 - Sesión 1", "distM": 20280, "durS": 3636, "avgHr": 114, "maxHr": 136}, {"id": 24899631765, "date": "2026-10-29", "time": "17:38", "sport": "run", "name": "Prueba de 30 minutos (carrera)", "distM": 10521, "durS": 3612, "avgHr": 162, "maxHr": 186, "elev": 123}, {"id": 24910982648, "date": "2026-10-30", "time": "18:28", "sport": "swim", "name": "Semana 5 - Sesión 2", "distM": 1830, "durS": 3252, "avgHr": 143, "maxHr": 180}, {"id": 24920175921, "date": "2026-10-31", "time": "09:46", "sport": "brick", "name": "Fraijanes Multideporte", "distM": 32669, "durS": 6192, "maxHr": 176, "elev": 36}, {"id": 24957214174, "date": "2026-11-03", "time": "15:12", "sport": "swim", "name": "Semana 6 - Sesión 2", "distM": 1680, "durS": 2972, "avgHr": 151, "maxHr": 172}, {"id": 24958816158, "date": "2026-11-03", "time": "19:17", "sport": "strength", "name": "Fuerza S6: 3x6-8", "distM": 0, "durS": 2561, "avgHr": 110, "maxHr": 151}, {"id": 24967637154, "date": "2026-11-04", "time": "12:08", "sport": "bike", "name": "Bicicleta Semana 6, Sesión 1", "distM": 21890, "durS": 3966, "avgHr": 116, "maxHr": 135}, {"id": 24989082204, "date": "2026-11-06", "time": "10:36", "sport": "swim", "name": "Semana 6 - Sesión 2", "distM": 1980, "durS": 3333, "avgHr": 151, "maxHr": 180}, {"id": 25000235408, "date": "2026-11-07", "time": "09:04", "sport": "brick", "name": "Fraijanes Multideporte", "distM": 36299, "durS": 6869, "maxHr": 173, "elev": 34}, {"id": 25010430669, "date": "2026-11-08", "time": "07:37", "sport": "run", "name": "Santa Catarina Pinula Carrera", "distM": 14058, "durS": 5416, "avgHr": 156, "maxHr": 175, "elev": 155}, {"id": 25049743757, "date": "2026-11-11", "time": "18:04", "sport": "bike", "name": "Semana 7 - Sesión 1", "distM": 23660, "durS": 4212, "avgHr": 116, "maxHr": 142}, {"id": 25060585741, "date": "2026-11-12", "time": "18:11", "sport": "run", "name": "Fraijanes - Semana 7 - Sesión 1", "distM": 10105, "durS": 3601, "avgHr": 158, "maxHr": 184, "elev": 159}, {"id": 25070775788, "date": "2026-11-13", "time": "18:16", "sport": "swim", "name": "Semana 7 - Sesión 2", "distM": 2100, "durS": 3523, "avgHr": 141, "maxHr": 165}, {"id": 25078632675, "date": "2026-11-14", "time": "08:45", "sport": "brick", "name": "Fraijanes Multideporte", "distM": 38661, "durS": 7422, "maxHr": 178, "elev": 35}, {"id": 25088139276, "date": "2026-11-15", "time": "07:12", "sport": "run", "name": "Guatemala Carrera", "distM": 15061, "durS": 5623, "avgHr": 149, "maxHr": 163, "elev": 53}, {"id": 25126159092, "date": "2026-11-18", "time": "18:19", "sport": "bike", "name": "Semana 8 - Sesión 1", "distM": 16250, "durS": 3006, "avgHr": 115, "maxHr": 154}, {"id": 25126363652, "date": "2026-11-18", "time": "19:13", "sport": "strength", "name": "Fuerza S8: 3x6-8", "distM": 0, "durS": 2422, "avgHr": 107, "maxHr": 153}, {"id": 25136725508, "date": "2026-11-19", "time": "18:14", "sport": "run", "name": "Fraijanes - Carrera S7 -S1", "distM": 6957, "durS": 2727, "avgHr": 148, "maxHr": 174, "elev": 105}, {"id": 25146533062, "date": "2026-11-20", "time": "17:46", "sport": "swim", "name": "Natación S8 - S2", "distM": 1290, "durS": 2140, "avgHr": 134, "maxHr": 162}, {"id": 25154006391, "date": "2026-11-21", "time": "09:00", "sport": "bike", "name": "Semana 8 - S2", "distM": 23500, "durS": 4208, "avgHr": 109, "maxHr": 130}, {"id": 25157294612, "date": "2026-11-21", "time": "17:27", "sport": "walk", "name": "Fraijanes Caminar", "distM": 1524, "durS": 1668, "avgHr": 93, "maxHr": 148, "elev": 42}, {"id": 25163283871, "date": "2026-11-22", "time": "07:01", "sport": "run", "name": "Santa Catarina Pinula Carrera", "distM": 9357, "durS": 3620, "avgHr": 149, "maxHr": 171, "elev": 101, "laps": [[405, 134], [368, 139], [382, 155], [384, 149], [386, 157], [388, 147], [391, 155], [391, 150], [384, 154], [397, 145]]}, {"id": 25190592658, "date": "2026-11-24", "time": "18:58", "sport": "swim", "name": "Natación S9 - S1", "distM": 1275, "durS": 2281, "avgHr": 140, "maxHr": 173}, {"id": 25220777406, "date": "2026-11-27", "time": "19:32", "sport": "swim", "name": "Natación S9 - S2", "distM": 810, "durS": 1430, "avgHr": 114, "maxHr": 151}, {"id": 25226331832, "date": "2026-11-28", "time": "08:21", "sport": "brick", "name": "Fraijanes Multideporte", "distM": 8571, "durS": 1993, "maxHr": 160, "elev": 34}, {"id": 25236353589, "date": "2026-11-29", "time": "06:38", "sport": "brick", "name": "Triatlón sprint (oficial 1:42:48)", "distM": 24396, "durS": 6177, "maxHr": 189, "elev": 45, "segments": [["Natación 750 m", "18:08", "153", "185"], ["T1 (85 m)", "3:14", "160", "188"], ["Bici 20 km (consola)", "58:36", "151", "176"], ["T2 (72 m)", "0:28", "171", "175"], ["Carrera 4,79 km (GPS)", "22:30", "182", "189"]]}, {"id": 25251363131, "date": "2026-11-30", "time": "18:05", "sport": "walk", "name": "Fraijanes Caminar", "distM": 3070, "durS": 2823, "avgHr": 84, "maxHr": 109, "elev": 41}, {"id": 25262775261, "date": "2026-12-01", "time": "17:36", "sport": "walk", "name": "Fraijanes Caminar", "distM": 3223, "durS": 2755, "avgHr": 96, "maxHr": 118, "elev": 56}, {"id": 25284779752, "date": "2026-12-03", "time": "17:45", "sport": "walk", "name": "Fraijanes Caminar", "distM": 3213, "durS": 3319, "avgHr": 85, "maxHr": 125, "elev": 66}]}
+{
+"updated": "2026-12-05",
+"activities": [
+{
+"id": 24548877757,
+"date": "2026-09-29",
+"time": "18:40",
+"sport": "swim",
+"name": "Semana 1 - Día 1",
+"distM": 1275,
+"durS": 2511,
+"avgHr": 132,
+"maxHr": 166
+},
+{
+"id": 24561191028,
+"date": "2026-09-30",
+"time": "17:40",
+"sport": "bike",
+"name": "Ciclismo en sala",
+"distM": 17860,
+"durS": 3026,
+"avgHr": 120,
+"maxHr": 141
+},
+{
+"id": 24584275409,
+"date": "2026-10-02",
+"time": "18:20",
+"sport": "swim",
+"name": "Semana 1 - Sesión 2",
+"distM": 1485,
+"durS": 2785,
+"avgHr": 128,
+"maxHr": 161
+},
+{
+"id": 24594845234,
+"date": "2026-10-03",
+"time": "12:52",
+"sport": "bike",
+"name": "Salida larga Z2 (bici)",
+"distM": 21240,
+"durS": 3608,
+"avgHr": 125,
+"maxHr": 147
+},
+{
+"id": 24603307735,
+"date": "2026-10-04",
+"time": "06:38",
+"sport": "run",
+"name": "Tirada larga 65 min",
+"distM": 10514,
+"durS": 3855,
+"avgHr": 147,
+"maxHr": 174,
+"elev": 113
+},
+{
+"id": 24631688481,
+"date": "2026-10-06",
+"time": "12:42",
+"sport": "swim",
+"name": "Semana 2 - Sesión 3",
+"distM": 1470,
+"durS": 2668,
+"avgHr": 142,
+"maxHr": 172
+},
+{
+"id": 24634327940,
+"date": "2026-10-06",
+"time": "18:47",
+"sport": "strength",
+"name": "Fuerza: Fundamento",
+"distM": 0,
+"durS": 3259,
+"avgHr": 97,
+"maxHr": 135
+},
+{
+"id": 24646771474,
+"date": "2026-10-07",
+"time": "18:36",
+"sport": "bike",
+"name": "Prueba de 20 minutos (bici)",
+"distM": 17860,
+"durS": 3000,
+"avgHr": 125,
+"maxHr": 149
+},
+{
+"id": 24658242740,
+"date": "2026-10-08",
+"time": "18:57",
+"sport": "run",
+"name": "Prueba de 30 minutos (carrera, cinta)",
+"distM": 11815,
+"durS": 3606,
+"avgHr": 146,
+"maxHr": 180
+},
+{
+"id": 24796400927,
+"date": "2026-10-20",
+"time": "15:24",
+"sport": "swim",
+"name": "Semana 4 - Prueba CSS",
+"distM": 1200,
+"durS": 2635,
+"avgHr": 142,
+"maxHr": 184
+},
+{
+"id": 24876261414,
+"date": "2026-10-27",
+"time": "18:17",
+"sport": "swim",
+"name": "Semana 5 - Sesión 1",
+"distM": 1620,
+"durS": 3083,
+"avgHr": 148,
+"maxHr": 176
+},
+{
+"id": 24885646299,
+"date": "2026-10-28",
+"time": "12:30",
+"sport": "bike",
+"name": "Semana 5 - Sesión 1",
+"distM": 20280,
+"durS": 3636,
+"avgHr": 114,
+"maxHr": 136
+},
+{
+"id": 24899631765,
+"date": "2026-10-29",
+"time": "17:38",
+"sport": "run",
+"name": "Prueba de 30 minutos (carrera)",
+"distM": 10521,
+"durS": 3612,
+"avgHr": 162,
+"maxHr": 186,
+"elev": 123
+},
+{
+"id": 24910982648,
+"date": "2026-10-30",
+"time": "18:28",
+"sport": "swim",
+"name": "Semana 5 - Sesión 2",
+"distM": 1830,
+"durS": 3252,
+"avgHr": 143,
+"maxHr": 180
+},
+{
+"id": 24920175921,
+"date": "2026-10-31",
+"time": "09:46",
+"sport": "brick",
+"name": "Fraijanes Multideporte",
+"distM": 32669,
+"durS": 6192,
+"maxHr": 176,
+"elev": 36
+},
+{
+"id": 24957214174,
+"date": "2026-11-03",
+"time": "15:12",
+"sport": "swim",
+"name": "Semana 6 - Sesión 2",
+"distM": 1680,
+"durS": 2972,
+"avgHr": 151,
+"maxHr": 172
+},
+{
+"id": 24958816158,
+"date": "2026-11-03",
+"time": "19:17",
+"sport": "strength",
+"name": "Fuerza S6: 3x6-8",
+"distM": 0,
+"durS": 2561,
+"avgHr": 110,
+"maxHr": 151
+},
+{
+"id": 24967637154,
+"date": "2026-11-04",
+"time": "12:08",
+"sport": "bike",
+"name": "Bicicleta Semana 6, Sesión 1",
+"distM": 21890,
+"durS": 3966,
+"avgHr": 116,
+"maxHr": 135
+},
+{
+"id": 24989082204,
+"date": "2026-11-06",
+"time": "10:36",
+"sport": "swim",
+"name": "Semana 6 - Sesión 2",
+"distM": 1980,
+"durS": 3333,
+"avgHr": 151,
+"maxHr": 180
+},
+{
+"id": 25000235408,
+"date": "2026-11-07",
+"time": "09:04",
+"sport": "brick",
+"name": "Fraijanes Multideporte",
+"distM": 36299,
+"durS": 6869,
+"maxHr": 173,
+"elev": 34
+},
+{
+"id": 25010430669,
+"date": "2026-11-08",
+"time": "07:37",
+"sport": "run",
+"name": "Santa Catarina Pinula Carrera",
+"distM": 14058,
+"durS": 5416,
+"avgHr": 156,
+"maxHr": 175,
+"elev": 155
+},
+{
+"id": 25049743757,
+"date": "2026-11-11",
+"time": "18:04",
+"sport": "bike",
+"name": "Semana 7 - Sesión 1",
+"distM": 23660,
+"durS": 4212,
+"avgHr": 116,
+"maxHr": 142
+},
+{
+"id": 25060585741,
+"date": "2026-11-12",
+"time": "18:11",
+"sport": "run",
+"name": "Fraijanes - Semana 7 - Sesión 1",
+"distM": 10105,
+"durS": 3601,
+"avgHr": 158,
+"maxHr": 184,
+"elev": 159
+},
+{
+"id": 25070775788,
+"date": "2026-11-13",
+"time": "18:16",
+"sport": "swim",
+"name": "Semana 7 - Sesión 2",
+"distM": 2100,
+"durS": 3523,
+"avgHr": 141,
+"maxHr": 165
+},
+{
+"id": 25078632675,
+"date": "2026-11-14",
+"time": "08:45",
+"sport": "brick",
+"name": "Fraijanes Multideporte",
+"distM": 38661,
+"durS": 7422,
+"maxHr": 178,
+"elev": 35
+},
+{
+"id": 25088139276,
+"date": "2026-11-15",
+"time": "07:12",
+"sport": "run",
+"name": "Guatemala Carrera",
+"distM": 15061,
+"durS": 5623,
+"avgHr": 149,
+"maxHr": 163,
+"elev": 53
+},
+{
+"id": 25126159092,
+"date": "2026-11-18",
+"time": "18:19",
+"sport": "bike",
+"name": "Semana 8 - Sesión 1",
+"distM": 16250,
+"durS": 3006,
+"avgHr": 115,
+"maxHr": 154
+},
+{
+"id": 25126363652,
+"date": "2026-11-18",
+"time": "19:13",
+"sport": "strength",
+"name": "Fuerza S8: 3x6-8",
+"distM": 0,
+"durS": 2422,
+"avgHr": 107,
+"maxHr": 153
+},
+{
+"id": 25136725508,
+"date": "2026-11-19",
+"time": "18:14",
+"sport": "run",
+"name": "Fraijanes - Carrera S7 -S1",
+"distM": 6957,
+"durS": 2727,
+"avgHr": 148,
+"maxHr": 174,
+"elev": 105
+},
+{
+"id": 25146533062,
+"date": "2026-11-20",
+"time": "17:46",
+"sport": "swim",
+"name": "Natación S8 - S2",
+"distM": 1290,
+"durS": 2140,
+"avgHr": 134,
+"maxHr": 162
+},
+{
+"id": 25154006391,
+"date": "2026-11-21",
+"time": "09:00",
+"sport": "bike",
+"name": "Semana 8 - S2",
+"distM": 23500,
+"durS": 4208,
+"avgHr": 109,
+"maxHr": 130
+},
+{
+"id": 25157294612,
+"date": "2026-11-21",
+"time": "17:27",
+"sport": "walk",
+"name": "Fraijanes Caminar",
+"distM": 1524,
+"durS": 1668,
+"avgHr": 93,
+"maxHr": 148,
+"elev": 42
+},
+{
+"id": 25163283871,
+"date": "2026-11-22",
+"time": "07:01",
+"sport": "run",
+"name": "Santa Catarina Pinula Carrera",
+"distM": 9357,
+"durS": 3620,
+"avgHr": 149,
+"maxHr": 171,
+"elev": 101,
+"laps": [
+[
+405,
+134
+],
+[
+368,
+139
+],
+[
+382,
+155
+],
+[
+384,
+149
+],
+[
+386,
+157
+],
+[
+388,
+147
+],
+[
+391,
+155
+],
+[
+391,
+150
+],
+[
+384,
+154
+],
+[
+397,
+145
+]
+]
+},
+{
+"id": 25190592658,
+"date": "2026-11-24",
+"time": "18:58",
+"sport": "swim",
+"name": "Natación S9 - S1",
+"distM": 1275,
+"durS": 2281,
+"avgHr": 140,
+"maxHr": 173
+},
+{
+"id": 25220777406,
+"date": "2026-11-27",
+"time": "19:32",
+"sport": "swim",
+"name": "Natación S9 - S2",
+"distM": 810,
+"durS": 1430,
+"avgHr": 114,
+"maxHr": 151
+},
+{
+"id": 25226331832,
+"date": "2026-11-28",
+"time": "08:21",
+"sport": "brick",
+"name": "Fraijanes Multideporte",
+"distM": 8571,
+"durS": 1993,
+"maxHr": 160,
+"elev": 34
+},
+{
+"id": 25236353589,
+"date": "2026-11-29",
+"time": "06:38",
+"sport": "brick",
+"name": "Triatlón sprint (oficial 1:42:48)",
+"distM": 24396,
+"durS": 6177,
+"maxHr": 189,
+"elev": 45,
+"segments": [
+[
+"Natación 750 m",
+"18:08",
+"153",
+"185"
+],
+[
+"T1 (85 m)",
+"3:14",
+"160",
+"188"
+],
+[
+"Bici 20 km (consola)",
+"58:36",
+"151",
+"176"
+],
+[
+"T2 (72 m)",
+"0:28",
+"171",
+"175"
+],
+[
+"Carrera 4,79 km (GPS)",
+"22:30",
+"182",
+"189"
+]
+]
+},
+{
+"id": 25251363131,
+"date": "2026-11-30",
+"time": "18:05",
+"sport": "walk",
+"name": "Fraijanes Caminar",
+"distM": 3070,
+"durS": 2823,
+"avgHr": 84,
+"maxHr": 109,
+"elev": 41
+},
+{
+"id": 25262775261,
+"date": "2026-12-01",
+"time": "17:36",
+"sport": "walk",
+"name": "Fraijanes Caminar",
+"distM": 3223,
+"durS": 2755,
+"avgHr": 96,
+"maxHr": 118,
+"elev": 56
+},
+{
+"id": 25284779752,
+"date": "2026-12-03",
+"time": "17:45",
+"sport": "walk",
+"name": "Fraijanes Caminar",
+"distM": 3213,
+"durS": 3319,
+"avgHr": 85,
+"maxHr": 125,
+"elev": 66
+}
+]
+}
