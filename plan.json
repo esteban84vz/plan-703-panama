@@ -2119,7 +2119,9 @@
        "distanceMeters": 1515,
        "primaryZone": "Zona 4-5",
        "humanReadable": "Cal: 27 largos (405 m) con drills\nPrueba 1: 27 largos (405 m) maximo esfuerzo - anota el tiempo\nRecuperar 10 min\nPrueba 2: 14 largos (210 m) maximo esfuerzo - anota el tiempo\nCSS = (405 - 210) / (tiempo405 - tiempo210), en segundos\nResto: 20 largos (300 m) Z2 continuo\nEnfriar: 13 largos (195 m)",
-       "distanceMetersOriginal": 2200
+       "distanceMetersOriginal": 2200,
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
