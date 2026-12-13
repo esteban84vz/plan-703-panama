@@ -2306,7 +2306,9 @@
        "completed": false,
        "durationMinutes": 65,
        "primaryZone": "Zona 5",
-       "humanReadable": "Cal 15 min\n4x1600 m a 4:56-5:01/km, 90 s trote\nEnfriar 10 min"
+       "humanReadable": "Cal 15 min\n4x1600 m a 4:56-5:01/km, 90 s trote\nEnfriar 10 min",
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
@@ -2325,7 +2327,9 @@
        "distanceMeters": 2400,
        "primaryZone": "Zona 3",
        "humanReadable": "Cal: 20 largos (300 m) fácil\n127 largos (1,905 m) continuos a CSS+5 s (2:20 en piscina, ~21 s/largo; espera 5-10% más lento en mar)\nEnfriar: 13 largos (195 m)\nTotal ~2,400 m",
-       "distanceMetersOriginal": 2300
+       "distanceMetersOriginal": 2300,
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
@@ -2346,7 +2350,9 @@
        "targetHR": {
         "low": 111,
         "high": 123
-       }
+       },
+       "missed": true,
+       "testNote": "Sin registro"
       },
       {
        "id": "w11-sat-run",
@@ -2361,7 +2367,9 @@
        "targetPace": {
         "low": "6:00",
         "high": "6:15"
-       }
+       },
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
