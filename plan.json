@@ -2460,7 +2460,9 @@
        "distanceMeters": 1635,
        "primaryZone": "Zona 2",
        "humanReadable": "Cal: 20 largos (300 m) fácil\nTécnica: 6x4 largos (60 m) drills (catch-up, dedos rozando), 15 s pausa\nPrincipal: 4x13 largos (195 m) Z2 (CSS+10 s, ~22 s/largo), 20 s pausa\nEnfriar: 13 largos (195 m) pull",
-       "distanceMetersOriginal": 1600
+       "distanceMetersOriginal": 1600,
+       "missed": true,
+       "testNote": "Sin registro"
       },
       {
        "id": "w12-tue-str",
@@ -2470,7 +2472,9 @@
        "description": "Pierna, core y espalda. Hazla al menos 6 h después de la natación y nunca antes de un día de calidad.",
        "completed": false,
        "durationMinutes": 35,
-       "humanReadable": "Fuerza (3x6-8, carga moderada)\nSentadilla goblet / prensa, zancadas o step-ups, peso muerto rumano a una pierna, remo o jalón, elevaciones de talón\nCore: plancha 3x45 s, plancha lateral 2x30 s, dead bug 2x12"
+       "humanReadable": "Fuerza (3x6-8, carga moderada)\nSentadilla goblet / prensa, zancadas o step-ups, peso muerto rumano a una pierna, remo o jalón, elevaciones de talón\nCore: plancha 3x45 s, plancha lateral 2x30 s, dead bug 2x12",
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
@@ -2491,7 +2495,9 @@
        "targetHR": {
         "low": 111,
         "high": 123
-       }
+       },
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
