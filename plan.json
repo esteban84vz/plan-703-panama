@@ -2558,7 +2558,9 @@
        "targetHR": {
         "low": 111,
         "high": 123
-       }
+       },
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
