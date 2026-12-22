@@ -2581,7 +2581,9 @@
        "targetHR": {
         "low": 145,
         "high": 159
-       }
+       },
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     }
