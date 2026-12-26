@@ -2705,7 +2705,9 @@
        "completed": false,
        "durationMinutes": 65,
        "primaryZone": "Zona 4",
-       "humanReadable": "Cal 15 min\n25 min a 5:06-5:15/km\nEnfriar 10 min"
+       "humanReadable": "Cal 15 min\n25 min a 5:06-5:15/km\nEnfriar 10 min",
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
@@ -2724,7 +2726,9 @@
        "distanceMeters": 2355,
        "primaryZone": "Zona 2-3",
        "humanReadable": "Cal: 20 largos (300 m) fácil + 4x4 largos (60 m) técnica\nPrincipal: 4x27 largos (405 m) a CSS+8 s (~21-22 s/largo), 20 s pausa\nEnfriar: 13 largos (195 m)",
-       "distanceMetersOriginal": 2300
+       "distanceMetersOriginal": 2300,
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
