@@ -2749,7 +2749,9 @@
        "targetHR": {
         "low": 111,
         "high": 123
-       }
+       },
+       "missed": true,
+       "testNote": "Sin registro"
       },
       {
        "id": "w13-sat-run",
@@ -2764,7 +2766,9 @@
        "targetPace": {
         "low": "6:00",
         "high": "6:15"
-       }
+       },
+       "missed": true,
+       "testNote": "Sin registro"
       }
      ]
     },
